@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAPAS CHESS PROFILE</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ padding:20px;
+ background:#07130f;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+
+h1{
+ color:#e9c46a;
+ letter-spacing:3px;
+}
+
+.profile{
+ max-width:420px;
+ margin:25px auto;
+ padding:25px;
+ background:linear-gradient(145deg,#172c25,#0d1b17);
+ border:2px solid #d6ad45;
+ border-radius:22px;
+ box-shadow:0 0 25px #b58a3033;
+}
+
+.avatar{
+ width:110px;
+ height:110px;
+ margin:15px auto;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:linear-gradient(145deg,#f6d878,#a87920);
+ color:#142018;
+ font-size:65px;
+ border:4px solid #fff0b0;
+}
+
+.name{
+ font-size:28px;
+ color:#f5d47a;
+ font-weight:bold;
+}
+
+.subtitle{
+ color:#b9c9c0;
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:13px;
+ margin-top:25px;
+}
+
+.stat{
+ background:#091710;
+ padding:18px 8px;
+ border:1px solid #94732e;
+ border-radius:13px;
+}
+
+.number{
+ font-size:30px;
+ color:#f5d47a;
+ font-weight:bold;
+}
+
+.stat p{
+ margin:8px 0 0;
+ font-size:13px;
+ letter-spacing:1px;
+}
+
+button{
+ width:100%;
+ padding:14px;
+ margin-top:15px;
+ border:0;
+ border-radius:10px;
+ background:linear-gradient(90deg,#e9c46a,#a87920);
+ color:#101a13;
+ font-size:15px;
+ font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>♟ TAPAS CHESS</h1>
+
+<div class="profile">
+
+ <div class="avatar">♞</div>
+
+ <div class="name">TAPAS</div>
+ <p class="subtitle">CHESS PLAYER</p>
+
+ <div class="stats">
+
+  <div class="stat">
+   <div class="number" id="wins">0</div>
+   <p>WINS</p>
+  </div>
+
+  <div class="stat">
+   <div class="number" id="losses">0</div>
+   <p>LOSSES</p>
+  </div>
+
+  <div class="stat">
+   <div class="number" id="draws">0</div>
+   <p>DRAWS</p>
+  </div>
+
+  <div class="stat">
+   <div class="number" id="games">0</div>
+   <p>TOTAL GAMES</p>
+  </div>
+
+ </div>
+
+ <button onclick="location.href='index.html'">
+ HOME
+ </button>
+
+ <button onclick="location.href='chess.html'">
+ PLAY CHESS
+ </button>
+
+</div>
+
+<script>
+const wins = Number(localStorage.getItem("wins") || 0);
+const losses = Number(localStorage.getItem("losses") || 0);
+const draws = Number(localStorage.getItem("draws") || 0);
+
+document.getElementById("wins").textContent = wins;
+document.getElementById("losses").textContent = losses;
+document.getElementById("draws").textContent = draws;
+document.getElementById("games").textContent =
+wins + losses + draws;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+
+body {
+  background-color: #101820;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+h1 {
+  color: gold;
+  font-size: 40px;
+  margin-top: 80px;
+}
+
+h2 {
+  color: white;
+}
+
+p {
+  color: lightgray;
+  font-size: 18px;
+}
+
+button {
+  background-color: gold;
+  color: black;
+  padding: 15px 30px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+}
